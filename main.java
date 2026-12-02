@@ -11,5 +11,16 @@ public class Main
 {
 	public static void main(String[] args) {
 		Scanner leitor = new Scanner (System.in);
+		System.out.print ("Aproxime o dedo do scanner");
+		String leituraCodigo = scanner.next.line().trim(); /**leitura do input**/
+		
+		try {
+		    
+		}
+		
+		
+		
+		
+		
 	}
 }
